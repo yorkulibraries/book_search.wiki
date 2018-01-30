@@ -13,7 +13,7 @@ https://github.com/kaize/validates
 ### Other Tools
 https://github.com/charliesome/better_errors
 https://github.com/zdavatz/spreadsheet
-https://github.com/chaps-io/public_activity
+https://github.com/chaps-io/public_activity or https://github.com/collectiveidea/audited
 
 ## Testing
 https://github.com/DatabaseCleaner/database_cleaner
