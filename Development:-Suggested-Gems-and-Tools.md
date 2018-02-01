@@ -17,7 +17,7 @@ https://github.com/chaps-io/public_activity or https://github.com/collectiveidea
 
 ## Testing
 https://github.com/DatabaseCleaner/database_cleaner
-https://github.com/thoughtbot/factory_girl_rails
+https://github.com/thoughtbot/factory_bot_rails
 
 ### Testing Automation
 https://github.com/guard/guard
